@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحديثات وتطبيقات المبرمج أبو زكرياء</title>
+<style>
+*{box-sizing:border-box;font-family:Tahoma,Arial}
+body{margin:0;background:#0d1b2e;color:#fff;text-align:center}
+.header{padding:25px 15px}
+.header h1{font-size:28px;margin:5px;line-height:1.4}
+.header p{color:#aaa}
+.telegram{display:block;background:#1da1f2;color:#fff;margin:10px 20px;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold}
+.search{margin:15px 20px}
+.search input{width:100%;padding:13px;border-radius:10px;border:none;font-size:16px;text-align:center}
+.apps{display:flex;flex-direction:column;gap:15px;padding:15px 20px 30px}
+.card{background:#fff;color:#000;border-radius:15px;padding:15px;text-align:right;display:flex;gap:12px;align-items:center}
+.card img{width:70px;height:70px;border-radius:15px;object-fit:cover;background:#ddd}
+.card h3{margin:0;font-size:18px}
+.card p{margin:5px 0;color:#555;font-size:14px}
+.btn{display:block;background:#25D366;color:#fff;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:8px}
+.badge{background:#ffcc00;font-size:12px;padding:3px 8px;border-radius:20px}
+.footer{color:#aaa;font-size:13px;padding:15px}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📱 تحديثات وتطبيقات<br>المبرمج أبو زكرياء</h1>
+  <p>كل تحديثات وتطبيقاتي في مكان واحد</p>
+</div>
+
+<a class="telegram" href="https://t.me/abinv2030gij" target="_blank">اشترك في قناة التلجرام</a>
+
+<div class="search">
+  <input type="text" id="search" onkeyup="filterApps()" placeholder="🔍 ابحث عن تطبيق...">
+</div>
+
+<div class="apps" id="apps">
+
+  <!-- التطبيق الأول -->
+  <div class="card app">
+    <img src="https://via.placeholder.com/70" alt="تطبيق">
+    <div style="flex:1">
+      <h3>ضبط البيانات 4G / 3G <span class="badge">جديد</span></h3>
+      <p>شغل النت على 4G و 3G بضغطة واحدة، وحل مشكلة ضعف الشبكة.</p>
+      <p>⭐ 4.8 - الحجم: 5MB</p>
+      <a class="btn" href="https://t.me/abinv2030gij/3">⬇️ تحميل التطبيق</a>
+    </div>
+  </div>
+
+  <!-- انسخ من هنا عشان تضيف تطبيق جديد -->
+  <div class="card app">
+    <img src="https://via.placeholder.com/70" alt="تطبيق">
+    <div style="flex:1">
+      <h3>اسم التطبيق الثاني</h3>
+      <p>اكتب هنا وصف التطبيق الثاني.</p>
+      <a class="btn" href="https://t.me/abinv2030gij">⬇️ تحميل التطبيق</a>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">جميع الحقوق محفوظة لدى المبرمجابوزكرياءالخزرجي © 2026 - تحديثات وتطبيقات المبرمج أبو زكرياء</div>
+
+<script>
+function filterApps(){
+  let v = document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('.app').forEach(a=>{
+    a.style.display = a.innerText.toLowerCase().includes(v) ? 'flex' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>
